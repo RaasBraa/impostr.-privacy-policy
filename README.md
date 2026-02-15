@@ -15,8 +15,6 @@ Impostr. is an iOS (and Android) application that:
 
 The privacy policy is in [privacy-policy.md](privacy-policy.md).
 
-**Hosting:** Push this folder to a repo (e.g. `RaasBraa/Privacy-Policy-Impostr`). You can use the raw file URL in the app, or enable **GitHub Pages** (Settings → Pages → source: main, / (root) or /docs) and use `https://<user>.github.io/Privacy-Policy-Impostr/` for a nicer in-app link.
-
 ### Key points
 - **Data we use**: Device identifiers, usage data, and advertising data (for ads)
 - **Third parties**: Google AdMob for ads
